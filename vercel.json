@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/profile/fetch",
+      "destination": "/api/profile/fetch"
+    },
+    {
+      "source": "/api/profiles/inspect",
+      "destination": "/api/profile/fetch"
+    },
+    {
+      "source": "/api/profiles",
+      "destination": "/api/profiles"
+    },
+    {
+      "source": "/api/ranking",
+      "destination": "/api/ranking"
+    },
+    {
+      "source": "/api/rankings/sponsored",
+      "destination": "/api/ranking?type=sponsored"
+    },
+    {
+      "source": "/api/rankings/most-followed",
+      "destination": "/api/ranking?type=most-followed"
+    },
+    {
+      "source": "/api/challenge",
+      "destination": "/api/challenge"
+    },
+    {
+      "source": "/api/challenges",
+      "destination": "/api/challenge"
+    },
+    {
+      "source": "/api/auth",
+      "destination": "/api/auth"
+    },
+    {
+      "source": "/api/payments",
+      "destination": "/api/payments"
+    },
+    {
+      "source": "/api/payments/create",
+      "destination": "/api/payments?action=create"
+    },
+    {
+      "source": "/api/payments/confirm",
+      "destination": "/api/payments?action=confirm"
+    },
+    {
+      "source": "/api/stats",
+      "destination": "/api/stats"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
